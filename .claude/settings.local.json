@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Start-Sleep -Seconds 4)",
+      "Bash(Get-Content \"C:\\\\Users\\\\uma61\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-uma61-OneDrive----Claude-claude-code-treasure-game-initial-claude-code-treasure-game-initial\\\\9cb0af67-125f-4c2a-852f-16bc5c758aad\\\\tasks\\\\bvg7yr4wb.output\")"
+    ]
+  }
+}
