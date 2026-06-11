@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\uma61\\\\OneDrive\\\\文件\\\\Claude\\\\claude_code_treasure_game-initial\" -Name)",
+      "Bash(Select-Object -First 20)",
+      "PowerShell(npm update *)",
+      "Skill(run)",
+      "Bash(npx playwright *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(cd /tmp)",
+      "Bash(node \"C:\\\\Users\\\\uma61\\\\AppData\\\\Local\\\\Temp\\\\verify_treasure.mjs\")",
+      "PowerShell(Set-Location *)",
+      "PowerShell(Get-ChildItem *)",
+      "Bash(vercel --version)",
+      "Bash(npm install *)",
+      "Bash(vercel whoami *)",
+      "Bash(vercel --prod --yes)",
+      "Bash(git *)",
+      "Bash(gh *)",
+      "PowerShell(gh *)",
+      "Bash(node *)"
+    ]
+  }
+}
